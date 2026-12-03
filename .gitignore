@@ -1,0 +1,10 @@
+*.partial
+*.log
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+*.p12
+*.sqlite*
+*.db
